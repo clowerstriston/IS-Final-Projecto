@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+    <title>Triston Clowers</title>
+    <link rel="icon" type="image/x-icon" href="assets/img/favicon.ico" />
+
+    <script src="https://use.fontawesome.com/releases/v6.3.0/js/all.js" crossorigin="anonymous"></script>
+
+    <link href="https://fonts.googleapis.com/css?family=Saira+Extra+Condensed:500,700" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css?family=Muli:400,400i,800,800i" rel="stylesheet" />
+
+    <link href="css/styles.css" rel="stylesheet" />
+
+    <style>
+        :root {
+            --dark-blue: #0f2747;
+            --black: #0b0b0b;
+            --white: #ffffff;
+            --light-gray: #f5f7fa;
+            --text-gray: #5f6773;
+            --border-gray: #d9dee7;
+        }
+
+        body {
+            color: var(--black);
+            background-color: var(--white);
+        }
+
+        #sideNav {
+            background: linear-gradient(180deg, #08111f 0%, var(--dark-blue) 100%) !important;
+        }
+
+        #sideNav .navbar-brand .img-profile {
+            border: 0.35rem solid rgba(255,255,255,0.2);
+            box-shadow: 0 8px 24px rgba(0,0,0,0.35);
+        }
+
+        .text-primary {
+            color: var(--dark-blue) !important;
+        }
+
+        a {
+            color: var(--dark-blue);
+        }
+
+        a:hover,
+        a:focus,
+        a:active {
+            color: #09192f;
+        }
+
+        .resume-section {
+            padding-top: 5rem;
+            padding-bottom: 5rem;
+        }
+
+        .resume-section-content h1,
+        .resume-section-content h2,
+        .resume-section-content h3 {
+            color: var(--black);
+        }
+
+        .subheading {
+            color: var(--text-gray);
+        }
+
+        hr.m-0 {
+            border-top: 1px solid var(--border-gray);
+        }
+
+        #about {
+            position: relative;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            background:
+                linear-gradient(rgba(8, 17, 31, 0.72), rgba(15, 39, 71, 0.74)),
+                url("assets/img/bg.jpg") center center / cover no-repeat;
+            color: var(--white);
+        }
+
+        #about .resume-section-content {
+            position: relative;
+            z-index: 2;
+            max-width: 950px;
+        }
+
+        #about h1,
+        #about .subheading,
+        #about p,
+        #about a {
+            color: var(--white) !important;
+        }
+
+        #about .text-primary {
+            color: #c7daf6 !important;
+        }
+
+        .social-icons .social-icon {
+            background-color: rgba(255,255,255,0.12);
+            color: var(--white);
+            border: 1px solid rgba(255,255,255,0.15);
+        }
+
+        .social-icons .social-icon:hover {
+            background-color: var(--white);
+            color: var(--dark-blue);
+        }
+
+        .experience-card,
+        .leadership-card,
+        .skill-box,
+        .award-box,
+        .goal-box {
+            background: var(--light-gray);
+            border-left: 5px solid var(--dark-blue);
+            border-radius: 0.5rem;
+            padding: 1.25rem 1.5rem;
+            margin-bottom: 1.5rem;
+        }
+
+        ul.custom-list {
+            padding-left: 1.2rem;
+            margin-bottom: 0;
+        }
+
+        ul.custom-list li {
+            margin-bottom: 0.5rem;
+        }
+
+        .interest-box {
+            background: linear-gradient(135deg, #ffffff 0%, #eef3f9 100%);
+            border: 1px solid var(--border-gray);
+            border-radius: 0.5rem;
+            padding: 1.5rem;
+        }
+
+        @media (max-width: 991.98px) {
+            #about {
+                min-height: auto;
+                padding-top: 7rem;
+                padding-bottom: 5rem;
+                background-attachment: scroll;
+            }
+        }
+    </style>
+</head>
+
+<body id="page-top">
+    <!-- 🔥 Top Right Navigation -->
+<div class="top-right-nav">
+    <a href="./html/from_scratch.html">Basketball</a>
+    <a href="./AI_GAME/market.html">Finance Game</a>
+</div>
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top" id="sideNav">
+        <a class="navbar-brand js-scroll-trigger" href="#page-top">
+            <span class="d-block d-lg-none">Triston Clowers</span>
+            <span class="d-none d-lg-block">
+                <img class="img-fluid img-profile rounded-circle mx-auto mb-2" src="assets/img/Profile.png" alt="Triston Clowers headshot" />
+            </span>
+        </a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarResponsive">
+            <ul class="navbar-nav">
+                <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#about">About</a></li>
+                <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#experience">Experience</a></li>
+                <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#leadership">Leadership</a></li>
+                <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#education">Education</a></li>
+                <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#vision">Professional Vision</a></li>
+                <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#skills">Skills</a></li>
+                <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#interests">Interests</a></li>
+                <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#awards">Awards</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="container-fluid p-0">
+        <section class="resume-section" id="about">
+            <div class="resume-section-content">
+                <h1 class="mb-0">
+                    Triston
+                    <span class="text-primary">Clowers</span>
+                </h1>
+
+                <div class="subheading mb-4">
+                    Provo, UT · (812) 568-6501 ·
+                    <a href="mailto:tclow23@byu.edu">tclow23@byu.edu</a>
+                </div>
+
+                <p class="lead mb-5">
+                    Driven pre-business student at Brigham Young University with a proven foundation in sales, leadership, client relationships, and long-term financial thinking. Demonstrated success generating revenue, mentoring teams, and building trust in high-performance environments. Long-term professional direction is to attend a top law school, develop deep expertise in estate planning and wealth transfer strategy, earn the CFP designation, and help build a firm serving high-net-worth individuals and families with both legal and financial guidance.
+                </p>
+
+                <div class="social-icons">
+                    <a class="social-icon" href="mailto:tclow23@byu.edu"><i class="fas fa-envelope"></i></a>
+                </div>
+            </div>
+        </section>
+
+        <hr class="m-0" />
+
+        <section class="resume-section" id="experience">
+            <div class="resume-section-content">
+                <h2 class="mb-5">Experience</h2>
+
+                <div class="experience-card">
+                    <div class="d-flex flex-column flex-md-row justify-content-between mb-2">
+                        <div>
+                            <h3 class="mb-0">Sales Representative</h3>
+                            <div class="subheading mb-2">Aptive Environmental</div>
+                        </div>
+                        <div class="flex-shrink-0"><span class="text-primary">Apr 2025 – Sep 2025</span></div>
+                    </div>
+                    <ul class="custom-list">
+                        <li>Generated more than <strong>$150,000 in revenue</strong> through direct client acquisition, persuasive communication, and strong closing ability.</li>
+                        <li>Ranked <strong>Top 25 nationwide</strong> and <strong>#1 in partnership for customer retention</strong>, reflecting elite relationship management and long-term client value creation.</li>
+                        <li>Won <strong>SYTYCS Best Pitch Competition</strong> for clarity, confidence, and persuasive communication.</li>
+                        <li>Mentored teammates through direct coaching, performance analysis, and in-field development.</li>
+                    </ul>
+                </div>
+
+                <div class="experience-card">
+                    <div class="d-flex flex-column flex-md-row justify-content-between mb-2">
+                        <div>
+                            <h3 class="mb-0">Testing Center Assistant</h3>
+                            <div class="subheading mb-2">BYU Testing Center</div>
+                        </div>
+                        <div class="flex-shrink-0"><span class="text-primary">Sep 2024 – Dec 2024</span></div>
+                    </div>
+                    <ul class="custom-list">
+                        <li>Oversaw test administration for <strong>1,000+ students</strong> while maintaining compliance, accuracy, and integrity under BYU standards.</li>
+                        <li>Delivered reliable customer service in a fast-paced, high-volume environment requiring precision and professionalism.</li>
+                        <li>Maintained strong operational consistency during peak testing periods.</li>
+                    </ul>
+                </div>
+
+                <div class="experience-card">
+                    <div class="d-flex flex-column flex-md-row justify-content-between mb-2">
+                        <div>
+                            <h3 class="mb-0">Youth Camp Director</h3>
+                            <div class="subheading mb-2">Move Mount Vernon</div>
+                        </div>
+                        <div class="flex-shrink-0"><span class="text-primary">Jul 2024 – Aug 2024</span></div>
+                    </div>
+                    <ul class="custom-list">
+                        <li>Developed and led athletic programs focused on discipline, performance, teamwork, and measurable improvement.</li>
+                        <li>Directed daily operations and coordinated staff to improve execution, engagement, and overall camp efficiency.</li>
+                        <li>Built strong relationships with youth participants and parents, strengthening trust and program satisfaction.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <hr class="m-0" />
+
+        <section class="resume-section" id="leadership">
+            <div class="resume-section-content">
+                <h2 class="mb-5">Leadership</h2>
+
+                <div class="leadership-card">
+                    <div class="d-flex flex-column flex-md-row justify-content-between mb-2">
+                        <div>
+                            <h3 class="mb-0">Volunteer Representative</h3>
+                            <div class="subheading mb-2">Church of Jesus Christ of Latter-day Saints · Santa Cruz, Bolivia</div>
+                        </div>
+                        <div class="flex-shrink-0"><span class="text-primary">Jul 2022 – Jul 2024</span></div>
+                    </div>
+                    <ul class="custom-list">
+                        <li>Led performance and development efforts for <strong>150+ missionaries</strong> through structured training, accountability, and one-on-one coaching.</li>
+                        <li>Worked with mission leadership to evaluate progress, set goals, and improve effectiveness across teams.</li>
+                        <li>Strengthened communication, leadership, and relationship-building skills through service across diverse populations.</li>
+                    </ul>
+                </div>
+
+                <div class="leadership-card">
+                    <div class="d-flex flex-column flex-md-row justify-content-between mb-2">
+                        <div>
+                            <h3 class="mb-0">Team Captain</h3>
+                            <div class="subheading mb-2">Mount Vernon High School Basketball</div>
+                        </div>
+                        <div class="flex-shrink-0"><span class="text-primary">Sep 2018 – Sep 2022</span></div>
+                    </div>
+                    <ul class="custom-list">
+                        <li>Led teammates in a culture centered on discipline, effort, accountability, and professionalism.</li>
+                        <li>Worked alongside coaches to support camps, events, and team development initiatives.</li>
+                        <li>Delivered leadership-focused messages that encouraged stronger effort, focus, and unity.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <hr class="m-0" />
+
+        <section class="resume-section" id="education">
+            <div class="resume-section-content">
+                <h2 class="mb-5">Education</h2>
+
+                <div class="experience-card">
+                    <div class="d-flex flex-column flex-md-row justify-content-between mb-2">
+                        <div>
+                            <h3 class="mb-0">Brigham Young University – Marriott School of Business</h3>
+                            <div class="subheading mb-2">Bachelor of Science in Pre-Business</div>
+                            <p class="mb-1"><strong>GPA:</strong> 3.79 / 4.00</p>
+                            <p class="mb-0"><strong>Honors:</strong> BYU Full Academic Scholarship Recipient</p>
+                        </div>
+                        <div class="flex-shrink-0"><span class="text-primary">Expected Apr 2028</span></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <hr class="m-0" />
+
+        <section class="resume-section" id="vision">
+            <div class="resume-section-content">
+                <h2 class="mb-5">Professional Vision</h2>
+
+                <div class="goal-box">
+                    <h3 class="mb-3">Long-Term Direction</h3>
+                    <ul class="custom-list">
+                        <li>Prepare for admission to a <strong>top law school</strong> with a long-term focus on trusts, estates, tax-aware planning, and generational wealth strategy.</li>
+                        <li>Build toward becoming an <strong>estate planning attorney</strong> who helps families protect assets, transfer wealth efficiently, and create lasting legacy structures.</li>
+                        <li>Pursue the <strong>CFP designation</strong> to pair legal planning with high-level personal financial guidance inside a relationship-driven advisory model.</li>
+                        <li>Help build a firm that integrates <strong>estate planning, wealth management, tax awareness, and long-term client trust</strong> for high-net-worth individuals and families.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <hr class="m-0" />
+
+        <section class="resume-section" id="skills">
+            <div class="resume-section-content">
+                <h2 class="mb-5">Skills</h2>
+
+                <div class="skill-box">
+                    <div class="subheading mb-3">Core Strengths</div>
+                    <ul class="custom-list">
+                        <li>Client Relationship Management</li>
+                        <li>Sales & Persuasion</li>
+                        <li>Leadership & Team Development</li>
+                        <li>Communication & Trust Building</li>
+                        <li>Performance Coaching</li>
+                        <li>Public Speaking</li>
+                        <li>Financial Markets & Personal Investing</li>
+                        <li>Long-Term Wealth Strategy Interest</li>
+                        <li>Fluent in Spanish</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <hr class="m-0" />
+
+        <section class="resume-section" id="interests">
+            <div class="resume-section-content">
+                <h2 class="mb-5">Interests</h2>
+
+                <div class="interest-box">
+                    <p class="mb-3">
+                        Strong interest in financial markets, wealth building, estate planning, and the long-term structure of client advisory relationships.
+                    </p>
+                    <p class="mb-3">
+                        Particularly interested in the intersection of law, investing, and legacy planning for families, business owners, and high-net-worth clients.
+                    </p>
+                    <p class="mb-0">
+                        Also passionate about athletics, discipline, leadership, and personal performance development.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <hr class="m-0" />
+
+        <section class="resume-section" id="awards">
+            <div class="resume-section-content">
+                <h2 class="mb-5">Awards</h2>
+
+                <div class="award-box">
+                    <ul class="custom-list">
+                        <li>BYU Full Academic Scholarship</li>
+                        <li>SYTYCS Best Pitch Competition Winner</li>
+                        <li>Top 25 Nationwide Sales Ranking</li>
+                        <li>#1 in Partnership for Customer Retention</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/scripts.js"></script>
+</body>
+</html>

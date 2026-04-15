@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Market Run</title>
+
+<style>
+    
+:root {
+    --dark-blue: #0f2747;
+    --black: #0b0b0b;
+    --white: #ffffff;
+    --light-gray: #f5f7fa;
+    --accent: #8ab4ff;
+    --good: #67d48f;
+    --bad: #ff7b7b;
+}
+
+body {
+    margin: 0;
+    font-family: Arial;
+    background: linear-gradient(135deg, var(--black), var(--dark-blue));
+    color: var(--white);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container {
+    width: 90%;
+    max-width: 800px;
+    background: rgba(255,255,255,0.05);
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.4);
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.stats {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+.stat {
+    background: rgba(255,255,255,0.08);
+    padding: 10px;
+    border-radius: 10px;
+    text-align: center;
+    width: 30%;
+}
+
+.market-box {
+    background: rgba(255,255,255,0.08);
+    padding: 20px;
+    border-radius: 12px;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    border-radius: 8px;
+    border: none;
+    margin-bottom: 10px;
+    font-size: 16px;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 10px;
+    background: var(--accent);
+    color: black;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    opacity: 0.9;
+}
+
+.result {
+    text-align: center;
+    margin-top: 15px;
+    font-size: 18px;
+}
+
+.good { color: var(--good); }
+.bad { color: var(--bad); }
+
+.log {
+    margin-top: 20px;
+    max-height: 150px;
+    overflow-y: auto;
+    font-size: 14px;
+}
+
+/* 🔥 Top Right Nav (same as main site) */
+.top-right-nav {
+    position: fixed;
+    top: 20px;
+    right: 30px;
+    z-index: 9999;
+    display: flex;
+    gap: 12px;
+}
+
+.top-right-nav a {
+    padding: 10px 16px;
+    background: rgba(15, 39, 71, 0.85);
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    font-size: 14px;
+    border: 1px solid rgba(255,255,255,0.15);
+    backdrop-filter: blur(6px);
+    transition: all 0.25s ease;
+}
+
+.top-right-nav a:hover {
+    background: white;
+    color: #0f2747;
+    transform: translateY(-2px);
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>💰 Market Run</h1>
+
+<div class="stats">
+    <div class="stat">Cash<br><span id="cash">$10000</span></div>
+    <div class="stat">Net Worth<br><span id="net">$10000</span></div>
+    <div class="stat">Round<br><span id="round">0</span></div>
+</div>
+
+<div class="market-box" id="marketText">
+    Click "Start Game" to begin your investing journey.
+</div>
+
+<input type="number" id="investment" placeholder="Enter amount to invest">
+
+<button onclick="playRound()">Invest</button>
+<button onclick="startGame()" style="margin-top:10px;">Start Game</button>
+
+<div class="result" id="result"></div>
+
+<div class="log" id="log"></div>
+
+</div>
+
+<script>
+
+let cash = 10000;
+let net = 10000;
+let round = 0;
+let started = false;
+
+function startGame() {
+    cash = 10000;
+    net = 10000;
+    round = 0;
+    started = true;
+
+    document.getElementById("log").innerHTML = "";
+    updateUI();
+
+    document.getElementById("marketText").innerText = "Market is open. Make your first move.";
+}
+
+function playRound() {
+
+    if (!started) return;
+
+    let invest = Number(document.getElementById("investment").value);
+
+    if (invest <= 0 || invest > cash) {
+        document.getElementById("result").innerText = "Invalid investment amount";
+        return;
+    }
+
+    round++;
+
+    let events = [
+        { text: "Bull market 📈", change: 1.25 },
+        { text: "Steady growth", change: 1.1 },
+        { text: "Flat market", change: 1 },
+        { text: "Minor dip", change: 0.9 },
+        { text: "Market crash 💥", change: 0.6 }
+    ];
+
+    let event = events[Math.floor(Math.random() * events.length)];
+
+    let resultAmount = Math.floor(invest * event.change);
+    let profit = resultAmount - invest;
+
+    cash -= invest;
+    cash += resultAmount;
+    net = cash;
+
+    let resultDiv = document.getElementById("result");
+
+    if (profit >= 0) {
+        resultDiv.innerHTML = `<span class="good">+ $${profit} (${event.text})</span>`;
+    } else {
+        resultDiv.innerHTML = `<span class="bad">- $${Math.abs(profit)} (${event.text})</span>`;
+    }
+
+    document.getElementById("marketText").innerText = event.text;
+
+    document.getElementById("log").innerHTML += `<div>Round ${round}: ${event.text} → ${profit >= 0 ? "+" : ""}${profit}</div>`;
+
+    updateUI();
+
+    if (cash <= 0) {
+        alert("Game Over. You went broke.");
+        started = false;
+    }
+
+    if (cash >= 50000) {
+        alert("You Win! You built serious wealth.");
+        started = false;
+    }
+}
+
+function updateUI() {
+    document.getElementById("cash").innerText = "$" + cash;
+    document.getElementById("net").innerText = "$" + net;
+    document.getElementById("round").innerText = round;
+}
+
+</script>
+
+</body>
+<!-- 🔥 Top Right Navigation -->
+<div class="top-right-nav">
+    <a href="../index.html">Home</a>
+    <a href="../html/from_scratch.html">Basketball</a>
+</div>
+</html>
